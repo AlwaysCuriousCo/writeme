@@ -1,0 +1,5 @@
+interface:
+  display_name: "Write a doc"
+  short_description: "Draft a document from source material."
+policy:
+  allow_implicit_invocation: false

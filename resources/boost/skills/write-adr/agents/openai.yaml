@@ -1,0 +1,5 @@
+interface:
+  display_name: "Write an ADR"
+  short_description: "Record or supersede an architecture decision."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Edit prose"
+  short_description: "Remove stock phrasing and tighten prose."
+policy:
+  allow_implicit_invocation: false

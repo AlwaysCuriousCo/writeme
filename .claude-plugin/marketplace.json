@@ -1,0 +1,15 @@
+{
+    "name": "alwayscurious",
+    "owner": {
+        "name": "Always Curious"
+    },
+    "description": "Always Curious skills for agent-written prose and documentation.",
+    "plugins": [
+        {
+            "name": "writeme",
+            "source": "./",
+            "description": "Skills that keep agent-written prose and documentation free of the edits people make by hand.",
+            "category": "productivity"
+        }
+    ]
+}

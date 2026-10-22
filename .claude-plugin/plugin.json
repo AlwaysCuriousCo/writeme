@@ -1,0 +1,30 @@
+{
+    "name": "writeme",
+    "version": "0.1.0",
+    "description": "Skills that keep agent-written prose and documentation free of the edits people make by hand: em dashes, stock phrases, coaching, stale docs, and ADR drift.",
+    "license": "MIT",
+    "repository": "https://github.com/AlwaysCuriousCo/writeme",
+    "author": {
+        "name": "Always Curious"
+    },
+    "keywords": [
+        "documentation",
+        "writing",
+        "adr",
+        "em-dash",
+        "skills"
+    ],
+    "skills": [
+        "./resources/boost/skills/writing-plainly",
+        "./resources/boost/skills/writing-docs",
+        "./resources/boost/skills/writing-adrs",
+        "./resources/boost/skills/writing-user-guides",
+        "./resources/boost/skills/strip-em-dashes",
+        "./resources/boost/skills/edit-prose",
+        "./resources/boost/skills/write-doc",
+        "./resources/boost/skills/write-adr",
+        "./resources/boost/skills/setup-docs",
+        "./resources/boost/skills/update-docs",
+        "./resources/boost/skills/audit-docs"
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "name": "alwayscurious",
+    "interface": {
+        "displayName": "Always Curious"
+    },
+    "plugins": [
+        {
+            "name": "writeme",
+            "source": {
+                "source": "local",
+                "path": "./"
+            },
+            "policy": {
+                "installation": "AVAILABLE",
+                "authentication": "ON_INSTALL"
+            },
+            "category": "Productivity"
+        }
+    ]
+}

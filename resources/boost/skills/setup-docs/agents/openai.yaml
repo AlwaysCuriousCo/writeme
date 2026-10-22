@@ -1,0 +1,5 @@
+interface:
+  display_name: "Set up docs"
+  short_description: "Map a repository's documentation structure."
+policy:
+  allow_implicit_invocation: false

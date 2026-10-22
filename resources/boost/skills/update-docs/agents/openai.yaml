@@ -1,0 +1,5 @@
+interface:
+  display_name: "Update docs"
+  short_description: "Bring documentation in line with code changes."
+policy:
+  allow_implicit_invocation: false

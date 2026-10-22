@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Document with edit mark">
+  <rect width="128" height="128" rx="24" fill="#15324B"/>
+  <path d="M35 22h43l16 16v68H35z" fill="#FFFDF8"/>
+  <path d="M78 22v16h16" fill="none" stroke="#15324B" stroke-width="4"/>
+  <path d="M47 54h34M47 66h34M47 78h21" fill="none" stroke="#15324B" stroke-linecap="round" stroke-width="5"/>
+  <path d="m72 94 22-22 8 8-22 22-11 3z" fill="#F4B942" stroke="#15324B" stroke-linejoin="round" stroke-width="3"/>
+</svg>

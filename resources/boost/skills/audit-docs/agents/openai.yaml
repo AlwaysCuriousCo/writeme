@@ -1,0 +1,5 @@
+interface:
+  display_name: "Audit docs"
+  short_description: "Check documentation for drift and writing issues."
+policy:
+  allow_implicit_invocation: false

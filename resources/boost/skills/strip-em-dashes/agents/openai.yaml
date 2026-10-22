@@ -1,0 +1,5 @@
+interface:
+  display_name: "Strip em dashes"
+  short_description: "Rewrite em dashes without changing meaning."
+policy:
+  allow_implicit_invocation: false
