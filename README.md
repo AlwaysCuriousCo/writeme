@@ -136,13 +136,9 @@ Name the files, a folder, or paste the text after the command. With no target, `
 - Claude Code, Claude Cowork, Codex, or another agent that reads skills.
 - For Boost: PHP 8.3+, a Laravel app, and [Laravel Boost](https://github.com/laravel/boost) 2.4+.
 
-The package contains no PHP code. Agents read the skill files directly.
-
 ## Contributing
 
-The rules come from real editing passes. To propose one, open an issue with the text an agent wrote and what you changed it to.
-
-All skills sit side by side in `resources/boost/skills/`, because Boost only finds skills one folder deep:
+These rules come from our own real editing passes. To help us improve writeme, open an issue with a text comparison of agentic output next to your own editing passes and we'll see if it can be wrapped up into the skills. 
 
 ```
 .agents/plugins/marketplace.json # Codex marketplace
