@@ -1,6 +1,6 @@
 # writeme
 
-Skills that stop coding agents from writing prose someone has to fix. Install them in Claude Code, Claude Cowork, Codex, or a Laravel app, and the agent writes docs, READMEs, ADRs, commit messages, and UI copy without the em dashes, stock phrases, and coaching you would otherwise edit out by hand. The same skills keep your docs and ADRs in step with the code.
+Skills that stop coding agents from writing prose someone has to fix. Install them in Claude Code, Claude Cowork, Codex, Grok Build, or a Laravel app, and the agent writes docs, READMEs, ADRs, commit messages, and UI copy without the em dashes, stock phrases, and coaching you would otherwise edit out by hand. The same skills keep your docs and ADRs in step with the code.
 
 Every rule comes from an edit a person kept making on agent-written text.
 
@@ -33,22 +33,22 @@ Eleven skills in two kinds, following the split in [Matt Pocock's skills](https:
 
 | Skill | Covers |
 |---|---|
-| [writing-plainly](resources/boost/skills/writing-plainly/SKILL.md) | All prose people read: no em dashes, no stock phrases, no persuasion or coaching, no invented examples. Every other skill builds on it. |
-| [writing-docs](resources/boost/skills/writing-docs/SKILL.md) | Reads the repo's doc structure, picks the document a change belongs in, and treats the doc update as part of done. |
-| [writing-adrs](resources/boost/skills/writing-adrs/SKILL.md) | Finds the repo's ADRs, checks changes against accepted decisions, and writes or supersedes ADRs. |
-| [writing-user-guides](resources/boost/skills/writing-user-guides/SKILL.md) | In-app end-user guides in a Laravel app, using the labels users see on screen. |
+| [writing-plainly](skills/writing-plainly/SKILL.md) | All prose people read: no em dashes, no stock phrases, no persuasion or coaching, no invented examples. Every other skill builds on it. |
+| [writing-docs](skills/writing-docs/SKILL.md) | Reads the repo's doc structure, picks the document a change belongs in, and treats the doc update as part of done. |
+| [writing-adrs](skills/writing-adrs/SKILL.md) | Finds the repo's ADRs, checks changes against accepted decisions, and writes or supersedes ADRs. |
+| [writing-user-guides](skills/writing-user-guides/SKILL.md) | In-app end-user guides in a Laravel app, using the labels users see on screen. |
 
 ### User-invoked
 
 | Command | Does |
 |---|---|
-| [edit-prose](resources/boost/skills/edit-prose/SKILL.md) | The full editing pass: em dashes, stock phrases, persuasion, coaching, filler. |
-| [strip-em-dashes](resources/boost/skills/strip-em-dashes/SKILL.md) | Rewrites every em dash out of the files or text you name, and changes nothing else. |
-| [write-doc](resources/boost/skills/write-doc/SKILL.md) | Drafts a new document from a short interview. |
-| [write-adr](resources/boost/skills/write-adr/SKILL.md) | Records a decision as a new ADR, or supersedes one. |
-| [setup-docs](resources/boost/skills/setup-docs/SKILL.md) | Maps the repo's docs, ADRs, and guides into `CLAUDE.md` or `AGENTS.md`. Run once per repo. |
-| [update-docs](resources/boost/skills/update-docs/SKILL.md) | Updates every doc the current branch's code changes affect. |
-| [audit-docs](resources/boost/skills/audit-docs/SKILL.md) | Reports or fixes writing habits, broken links, stale names, and ADR index drift. |
+| [edit-prose](skills/edit-prose/SKILL.md) | The full editing pass: em dashes, stock phrases, persuasion, coaching, filler. |
+| [strip-em-dashes](skills/strip-em-dashes/SKILL.md) | Rewrites every em dash out of the files or text you name, and changes nothing else. |
+| [write-doc](skills/write-doc/SKILL.md) | Drafts a new document from a short interview. |
+| [write-adr](skills/write-adr/SKILL.md) | Records a decision as a new ADR, or supersedes one. |
+| [setup-docs](skills/setup-docs/SKILL.md) | Maps the repo's docs, ADRs, and guides into `CLAUDE.md` or `AGENTS.md`. Run once per repo. |
+| [update-docs](skills/update-docs/SKILL.md) | Updates every doc the current branch's code changes affect. |
+| [audit-docs](skills/audit-docs/SKILL.md) | Reports or fixes writing habits, broken links, stale names, and ADR index drift. |
 
 ## Install
 
@@ -80,6 +80,16 @@ codex plugin marketplace add AlwaysCuriousCo/writeme
 
 Then enter `/plugins` in Codex, open the Always Curious marketplace, and install **writeme**. Start a new session to load the skills.
 
+### Grok Build
+
+Grok Build reads Claude Code plugins, so if writeme is installed in Claude Code, Grok already has the skills. Otherwise, install them with [skills.sh](https://skills.sh):
+
+```bash
+npx skills@latest add AlwaysCuriousCo/writeme -a grok
+```
+
+This copies the skills into the project's `.grok/skills/`. Add `-g` to copy them into `~/.grok/skills/` for every project instead. Run `npx skills@latest update` to refresh them.
+
 ### Laravel, with Laravel Boost
 
 ```bash
@@ -109,7 +119,7 @@ npx skills@latest add AlwaysCuriousCo/writeme
 
 The installer asks which skills and which agent to use. Run `npx skills@latest update` to refresh them.
 
-Any agent that reads `SKILL.md` folders can also use a copy. Copy the folders you want from `resources/boost/skills/` into the agent's skills folder, and include `writing-plainly`, since the others build on it. Claude.ai takes skill uploads one at a time under **Customize → Skills**. Copies don't update themselves.
+Any agent that reads `SKILL.md` folders can also use a copy. Copy the folders you want from `skills/` into the agent's skills folder, and include `writing-plainly`, since the others build on it. Claude.ai takes skill uploads one at a time under **Customize → Skills**. Copies don't update themselves.
 
 ## Use
 
@@ -121,6 +131,7 @@ Call a user-invoked skill by name:
 |---|---|
 | Claude Code, Claude Cowork | `/edit-prose`, or `/writeme:edit-prose` when installed as a plugin |
 | Codex | `$edit-prose` |
+| Grok Build | `/edit-prose` |
 | ChatGPT | `@edit-prose` |
 
 Name the files, a folder, or paste the text after the command. With no target, `edit-prose` and `strip-em-dashes` work on the markdown and text files changed in the working tree.
@@ -133,7 +144,7 @@ Name the files, a folder, or paste the text after the command. With no target, `
 
 ## Requirements
 
-- Claude Code, Claude Cowork, Codex, or another agent that reads skills.
+- Claude Code, Claude Cowork, Codex, Grok Build, or another agent that reads skills.
 - For Boost: PHP 8.3+, a Laravel app, and [Laravel Boost](https://github.com/laravel/boost) 2.4+.
 
 ## Contributing
@@ -148,25 +159,24 @@ These rules come from our own real editing passes. To help us improve writeme, o
 .codex-plugin/plugin.json        # Codex plugin manifest
 scripts/build-openai-plugin.py   # builds the ChatGPT plugin archive
 assets/plugin-icon.svg           # listing icon
-resources/boost/
-├── guidelines/core.md           # loaded in every Boost app
-└── skills/
-    ├── writing-plainly/         # model-invoked
-    ├── writing-docs/
-    ├── writing-adrs/
-    ├── writing-user-guides/
-    ├── edit-prose/              # user-invoked
-    ├── strip-em-dashes/
-    ├── write-doc/
-    ├── write-adr/
-    ├── setup-docs/
-    ├── update-docs/
-    └── audit-docs/
+guidelines/core.md               # loaded in every Boost app
+skills/
+├── writing-plainly/             # model-invoked
+├── writing-docs/
+├── writing-adrs/
+├── writing-user-guides/
+├── edit-prose/                  # user-invoked
+├── strip-em-dashes/
+├── write-doc/
+├── write-adr/
+├── setup-docs/
+├── update-docs/
+└── audit-docs/
 ```
 
 To add a skill:
 
-1. Create its folder in `resources/boost/skills/`.
+1. Create its folder in `skills/`.
 2. Add its path to `.claude-plugin/plugin.json`.
 3. Add a row to the matching table in this README.
 4. For a user-invoked skill, set `disable-model-invocation: true` in `SKILL.md` and `policy.allow_implicit_invocation: false` in `agents/openai.yaml`. A user-invoked skill may apply model-invoked skills, never another user-invoked one.

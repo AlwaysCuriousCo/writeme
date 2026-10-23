@@ -15,16 +15,16 @@
         "skills"
     ],
     "skills": [
-        "./resources/boost/skills/writing-plainly",
-        "./resources/boost/skills/writing-docs",
-        "./resources/boost/skills/writing-adrs",
-        "./resources/boost/skills/writing-user-guides",
-        "./resources/boost/skills/strip-em-dashes",
-        "./resources/boost/skills/edit-prose",
-        "./resources/boost/skills/write-doc",
-        "./resources/boost/skills/write-adr",
-        "./resources/boost/skills/setup-docs",
-        "./resources/boost/skills/update-docs",
-        "./resources/boost/skills/audit-docs"
+        "./skills/writing-plainly",
+        "./skills/writing-docs",
+        "./skills/writing-adrs",
+        "./skills/writing-user-guides",
+        "./skills/strip-em-dashes",
+        "./skills/edit-prose",
+        "./skills/write-doc",
+        "./skills/write-adr",
+        "./skills/setup-docs",
+        "./skills/update-docs",
+        "./skills/audit-docs"
     ]
 }

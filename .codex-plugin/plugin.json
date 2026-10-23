@@ -5,7 +5,7 @@
     "author": {
         "name": "Always Curious"
     },
-    "skills": "./resources/boost/skills/",
+    "skills": "./skills/",
     "interface": {
         "displayName": "writeme",
         "shortDescription": "Plain writing and docs",

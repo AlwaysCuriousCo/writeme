@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package the Boost skills as a portable ChatGPT and Codex plugin."""
+"""Package the skills as a portable ChatGPT and Codex plugin."""
 
 import json
 from pathlib import Path
@@ -7,7 +7,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "resources/boost/skills"
+SOURCE = ROOT / "skills"
 CLAUDE_MANIFEST = ROOT / ".claude-plugin/plugin.json"
 OUTPUT = ROOT / "dist/writeme.zip"
 
