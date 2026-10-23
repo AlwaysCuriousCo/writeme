@@ -177,11 +177,7 @@ To add a skill:
 
 When releasing, keep the version the same in `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json`. `python3 scripts/build-openai-plugin.py` checks this and writes the ChatGPT archive to `dist/`.
 
-The skills follow their own rules. The only em dashes are in example tables, as the text to remove.
-
 ## Credits
-
-The name comes from the DRINK ME and EAT ME labels in *Alice's Adventures in Wonderland*.
 
 The model-invoked and user-invoked split comes from [Matt Pocock's skills](https://github.com/mattpocock/skills).
 
