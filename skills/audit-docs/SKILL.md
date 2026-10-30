@@ -7,33 +7,22 @@ metadata:
 ---
 # Audit docs
 
-Check existing docs against the rules, all at once. Apply `writing-docs` and
-`writing-plainly`. For user guide folders in a Laravel app, also apply
-`writing-user-guides`. For ADR folders, also apply `writing-adrs`.
+Check existing docs against the rules, all at once. Apply `writing-repo-docs` and `writing-plainly`. For user guide folders in a Laravel app, also apply `writing-user-guides`. For ADR folders, also apply `writing-adrs`.
+
+Type: technical
 
 ## Target
 
-Use the folder or files the user named after the command, or the whole doc
-tree if they named none. If the user said "fix", edit files in place.
-Otherwise, report only.
+Use the folder or files the user named after the command, or the whole doc tree if they named none. If the user said "fix", edit files in place. Otherwise, report only.
 
 ## Checks
 
-1. **Writing.** Every em dash, phrase from Phrases to cut, and italics used
-   for emphasis, outside code and quotes. Search with grep, then read each
-   hit in context.
-2. **Links.** Every relative link and anchor points at a file and heading
-   that exist.
-3. **Names.** Commands, options, config keys, and labels in the docs still
-   exist in the code. Grep the code for each one you doubt.
-4. **ADRs.** The index lists every ADR, numbers have no duplicates, and each
-   superseded ADR links to an ADR that exists.
-5. **User guides** (if any). Each `README.md` contents list matches the
-   chapter files and their order.
+1. **Writing.** Every em dash, phrase from Phrases to cut, and italics used for emphasis, outside code and quotes. Search with grep, then read each hit in context.
+2. **Links.** Every relative link and anchor points at a file and heading that exist.
+3. **Names.** Commands, options, config keys, and labels in the docs still exist in the code. Grep the code for each one you doubt.
+4. **ADRs.** The index lists every ADR, numbers have no duplicates, and each superseded ADR links to an ADR that exists.
+5. **User guides** (if any). Each `README.md` contents list matches the chapter files and their order.
 
 ## Report
 
-Group findings by file, with line numbers, most serious first: broken links
-and stale names, then ADR drift, then writing. Give counts per check at the
-top. When fixing, say what you changed and list what you left for the user,
-such as a stale name with no clear replacement.
+Group findings by file, with line numbers, most serious first: broken links and stale names, then ADR drift, then writing. Give counts per check at the top. When fixing, say what you changed and list what you left for the user, such as a stale name with no clear replacement.

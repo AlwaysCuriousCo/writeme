@@ -7,14 +7,13 @@ metadata:
 ---
 # Write a doc
 
-Draft one document with the user. Apply `writing-plainly` throughout. In a
-repository, also apply `writing-docs`. If the document is an ADR, stop and
-suggest `/write-adr`.
+Draft one document with the user. Apply `writing-plainly` throughout. In a repository, also apply `writing-repo-docs`. If the document is an ADR, stop and suggest `/write-adr`.
+
+Type: general
 
 ## 1. Ask
 
-Ask only what the user's message and the repo don't already answer, in one
-message:
+Ask only what the user's message and the repo don't already answer, in one message:
 
 - **What it is**: the kind of document and its subject.
 - **Who reads it**, and what they will do after reading.
@@ -23,18 +22,14 @@ message:
 
 ## 2. Gather
 
-Read the sources. In a repository, read its doc structure the way
-`writing-docs` describes, and follow its conventions. Take commands, config,
-names, and output from the source, never from memory.
+Read the sources. In a repository, read its doc structure the way `writing-repo-docs` describes, and follow its conventions. Take commands, config, names, and output from the source, never from memory.
 
 ## 3. Draft
 
 - Open with what the reader came for.
 - Use headings only where the reader will scan for a section.
-- Leave a marked gap (`TODO: …`) for anything the sources don't settle,
-  rather than inventing it.
+- Leave a marked gap (`TODO: …`) for anything the sources don't settle, rather than inventing it.
 
 ## 4. Check and hand over
 
-Run Check before you finish from `writing-plainly`. Write the file, or reply
-with the text. List any `TODO` gaps for the user to fill.
+Run Check before you finish from `writing-plainly`. Write the file, or reply with the text. List any `TODO` gaps for the user to fill.

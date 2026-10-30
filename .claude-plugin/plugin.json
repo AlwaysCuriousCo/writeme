@@ -16,7 +16,7 @@
     ],
     "skills": [
         "./skills/writing-plainly",
-        "./skills/writing-docs",
+        "./skills/writing-repo-docs",
         "./skills/writing-adrs",
         "./skills/writing-user-guides",
         "./skills/strip-em-dashes",

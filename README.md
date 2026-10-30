@@ -34,7 +34,7 @@ Eleven skills in two kinds, following the split in [Matt Pocock's skills](https:
 | Skill | Covers |
 |---|---|
 | [writing-plainly](skills/writing-plainly/SKILL.md) | All prose people read: no em dashes, no stock phrases, no persuasion or coaching, no invented examples. Every other skill builds on it. |
-| [writing-docs](skills/writing-docs/SKILL.md) | Reads the repo's doc structure, picks the document a change belongs in, and treats the doc update as part of done. |
+| [writing-repo-docs](skills/writing-repo-docs/SKILL.md) | Reads the repo's doc structure, picks the document a change belongs in, and treats the doc update as part of done. |
 | [writing-adrs](skills/writing-adrs/SKILL.md) | Finds the repo's ADRs, checks changes against accepted decisions, and writes or supersedes ADRs. |
 | [writing-user-guides](skills/writing-user-guides/SKILL.md) | In-app end-user guides in a Laravel app, using the labels users see on screen. |
 
@@ -138,7 +138,7 @@ Name the files, a folder, or paste the text after the command. With no target, `
 
 ## Conventions
 
-`writing-docs` and `writing-adrs` follow the structure the repo already has. With none, they use `docs/` for developer docs and `docs/adr/` for ADRs, with the Nygard sections.
+`writing-repo-docs` and `writing-adrs` follow the structure the repo already has. With none, they use `docs/` for developer docs and `docs/adr/` for ADRs, with the Nygard sections.
 
 `writing-user-guides` looks for guides in `docs/guide-{audience}/`, one folder per audience (for example `docs/guide-admin/` and `docs/guide-app/`), each with a `README.md` contents list. To keep guides elsewhere, name the folders in your `CLAUDE.md` or `AGENTS.md`. It has specific guidance for [Filament](https://filamentphp.com), [Livewire](https://livewire.laravel.com), and [Inertia](https://inertiajs.com), and works without them.
 
@@ -162,7 +162,7 @@ assets/plugin-icon.svg           # listing icon
 guidelines/core.md               # loaded in every Boost app
 skills/
 ├── writing-plainly/             # model-invoked
-├── writing-docs/
+├── writing-repo-docs/
 ├── writing-adrs/
 ├── writing-user-guides/
 ├── edit-prose/                  # user-invoked

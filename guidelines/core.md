@@ -10,7 +10,7 @@ How agents working in this app write prose and keep its documentation current.
 ### Documentation
 
 - A change is not done until the docs it affects match, in the same change. Before adding or
-  editing a doc, activate the `writing-docs` skill.
+  editing a doc, activate the `writing-repo-docs` skill.
 - Before changing something an accepted ADR covers, or recording a decision, activate the
   `writing-adrs` skill.
 
