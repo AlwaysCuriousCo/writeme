@@ -7,7 +7,7 @@ metadata:
 ---
 # Set up docs
 
-Run once per repository. It writes the instructions that make agents apply `writing-repo-docs` on every change, for repos that don't get them from Laravel Boost.
+Run once per repository. It writes the instructions that make agents apply `writing-repo-docs` on every change.
 
 Type: technical
 
@@ -17,12 +17,12 @@ Read the structure as Read the structure first in `writing-repo-docs` describes,
 
 - the developer doc folder and its index
 - the ADR folder, its format, and the last number used
-- user guide folders and the audience each one is for (`docs/guide-admin/` for staff, for example)
+- user guide folders and their target audience (if specified)
 - `README.md`, `CHANGELOG.md`, and `UPGRADING.md`, and whether they exist
 
 ## 2. Confirm
 
-Show the user what you found, in a short list, and ask about anything unclear: a folder whose audience you can't tell, or a missing ADR folder they may want. Don't create folders unless they say so.
+Report finding to users via a short list and ask clarifying questions if needed. Do not create folders unless specified.
 
 ## 3. Write the instructions
 
@@ -37,8 +37,6 @@ Add this section to `CLAUDE.md` or `AGENTS.md` (whichever the repo uses, `AGENTS
 - Before changing something an accepted ADR covers, activate `writing-adrs`.
 - Write all prose for people with the `writing-plainly` skill.
 ```
-
-If the repo is a Laravel app with Laravel Boost installed and this package required, Boost already adds an equivalent guideline. Add only the folder lines.
 
 ## 4. Report
 
