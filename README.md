@@ -18,9 +18,9 @@ With the skills installed, the agent makes these edits itself:
 | Agent wrote | Agent writes |
 |---|---|
 | - **Edit** — the customer form: name, status… | - **Edit**: the customer form… |
-| **Catalog → Products.** This is where the products customers see are managed. | **Catalog → Products.** The products customers see. |
+| **Settings → Templates.** This is where the templates your team uses are managed. | **Settings → Templates.** The templates your team uses. |
 | Members are managed from the detail page, no need to open the form. | Manage members from the detail page. |
-| This is the fast way to copy last month's prices. | *(deleted)* |
+| This is the fast way to copy last month's report. | *(deleted)* |
 
 ## What's included
 
