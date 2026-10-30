@@ -1,6 +1,6 @@
 # writeme
 
-Skills that stop coding agents from writing prose someone has to fix. Install them in Claude Code, Claude Cowork, Codex, Grok Build, or a Laravel app, and the agent writes docs, READMEs, ADRs, commit messages, and UI copy without the em dashes, stock phrases, and coaching you would otherwise edit out by hand. The same skills keep your docs and ADRs in step with the code.
+Skills that stop coding agents from writing prose someone has to fix. Install them in Claude Code, Claude Cowork, Codex, Grok Build, or any agent that reads skills, and the agent writes docs, READMEs, ADRs, commit messages, and UI copy without the em dashes, stock phrases, and coaching you would otherwise edit out by hand. The same skills keep your docs and ADRs in step with the code.
 
 Every rule comes from an edit a person kept making on agent-written text.
 
@@ -24,7 +24,7 @@ With the skills installed, the agent makes these edits itself:
 
 ## What's included
 
-Eleven skills in two kinds, following the split in [Matt Pocock's skills](https://github.com/mattpocock/skills):
+Ten skills in two kinds, following the split in [Matt Pocock's skills](https://github.com/mattpocock/skills):
 
 - **Model-invoked** skills hold the rules. The agent loads one when the task fits, such as writing a doc, changing a feature whose docs must change, or touching something an ADR covers.
 - **User-invoked** skills run only when you call them. Each runs one task using the rules.
@@ -36,7 +36,6 @@ Eleven skills in two kinds, following the split in [Matt Pocock's skills](https:
 | [writing-plainly](skills/writing-plainly/SKILL.md) | All prose people read: no em dashes, no stock phrases, no persuasion or coaching, no invented examples. Every other skill builds on it. |
 | [writing-repo-docs](skills/writing-repo-docs/SKILL.md) | Reads the repo's doc structure, picks the document a change belongs in, and treats the doc update as part of done. |
 | [writing-adrs](skills/writing-adrs/SKILL.md) | Finds the repo's ADRs, checks changes against accepted decisions, and writes or supersedes ADRs. |
-| [writing-user-guides](skills/writing-user-guides/SKILL.md) | In-app end-user guides in a Laravel app, using the labels users see on screen. |
 
 ### User-invoked
 
@@ -90,25 +89,6 @@ npx skills@latest add AlwaysCuriousCo/writeme -a grok
 
 This copies the skills into the project's `.grok/skills/`. Add `-g` to copy them into `~/.grok/skills/` for every project instead. Run `npx skills@latest update` to refresh them.
 
-### Laravel, with Laravel Boost
-
-```bash
-composer require --dev alwayscurious/writeme
-php artisan boost:update
-```
-
-Boost adds the package's guideline to the app's `CLAUDE.md` or `AGENTS.md` and copies the skills into each agent's skills folder. It only reads direct dependencies, so require the package in the app itself. Tested with Laravel Boost 2.10.
-
-To leave a skill out, add it to `skills.exclude` in `config/boost.php`:
-
-```php
-'skills' => [
-    'exclude' => ['writing-user-guides'],
-],
-```
-
-To update, run `composer update alwayscurious/writeme` and `php artisan boost:update`.
-
 ### Other agents
 
 For an agent that supports [skills.sh](https://skills.sh):
@@ -123,7 +103,7 @@ Any agent that reads `SKILL.md` folders can also use a copy. Copy the folders yo
 
 ## Use
 
-Run `setup-docs` once in each repo where you want docs kept current. It records where the repo keeps its docs, ADRs, and guides so the agent finds them every session. A Laravel app with Boost doesn't need it.
+Run `setup-docs` once in each repo where you want docs kept current. It records where the repo keeps its docs, ADRs, and guides so the agent finds them every session.
 
 Call a user-invoked skill by name:
 
@@ -140,12 +120,9 @@ Name the files, a folder, or paste the text after the command. With no target, `
 
 `writing-repo-docs` and `writing-adrs` follow the structure the repo already has. With none, they use `docs/` for developer docs and `docs/adr/` for ADRs, with the Nygard sections.
 
-`writing-user-guides` looks for guides in `docs/guide-{audience}/`, one folder per audience (for example `docs/guide-admin/` and `docs/guide-app/`), each with a `README.md` contents list. To keep guides elsewhere, name the folders in your `CLAUDE.md` or `AGENTS.md`. It has specific guidance for [Filament](https://filamentphp.com), [Livewire](https://livewire.laravel.com), and [Inertia](https://inertiajs.com), and works without them.
-
 ## Requirements
 
 - Claude Code, Claude Cowork, Codex, Grok Build, or another agent that reads skills.
-- For Boost: PHP 8.3+, a Laravel app, and [Laravel Boost](https://github.com/laravel/boost) 2.4+.
 
 ## Contributing
 
@@ -159,12 +136,10 @@ These rules come from our own real editing passes. To help us improve writeme, o
 .codex-plugin/plugin.json        # Codex plugin manifest
 scripts/build-openai-plugin.py   # builds the ChatGPT plugin archive
 assets/plugin-icon.svg           # listing icon
-guidelines/core.md               # loaded in every Boost app
 skills/
 ├── writing-plainly/             # model-invoked
 ├── writing-repo-docs/
 ├── writing-adrs/
-├── writing-user-guides/
 ├── edit-prose/                  # user-invoked
 ├── strip-em-dashes/
 ├── write-doc/

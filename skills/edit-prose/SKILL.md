@@ -7,7 +7,7 @@ metadata:
 ---
 # Edit prose
 
-Apply the edits a human editor would make on generated text. Apply every rule in `writing-plainly`. If the text is a user guide in a Laravel app, also apply `writing-user-guides`. If it is an ADR, also apply `writing-adrs`.
+Apply the edits a human editor would make on generated text. Apply every rule in `writing-plainly`. If it is an ADR, also apply `writing-adrs`.
 
 Type: general
 

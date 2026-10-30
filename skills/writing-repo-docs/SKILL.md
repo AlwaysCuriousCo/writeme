@@ -8,7 +8,7 @@ metadata:
 
 Type: technical
 
-How to add and maintain documentation in a repository so it fits the structure already there. Apply `writing-plainly` to every sentence you write. For an architecture decision, also apply `writing-adrs`. For an in-app user guide in a Laravel app, also apply `writing-user-guides`.
+How to add and maintain documentation in a repository so it fits the structure already there. Apply `writing-plainly` to every sentence you write. For an architecture decision, also apply `writing-adrs`.
 
 ## Read the structure first
 
@@ -29,7 +29,7 @@ Follow the conventions you find: file naming, numbering, heading style, front ma
 | How to install, configure, or start using it | `README.md` |
 | How a part works, how to develop or operate it | Developer docs in `docs/` |
 | A decision between options with lasting consequences | A new ADR (`writing-adrs`) |
-| A screen users see in the app | The user guide page for that screen (`writing-user-guides`) |
+| A screen users see in the app | The user guide page for that screen, if the repo has user guides |
 | Anything a user or integrator would notice in a release | `CHANGELOG.md`, under Unreleased |
 | A breaking change and how to move past it | `UPGRADING.md`, or the changelog entry if there is none |
 

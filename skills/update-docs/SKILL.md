@@ -7,7 +7,7 @@ metadata:
 ---
 # Update docs
 
-Catch the docs up with code changes made without them. Apply `writing-repo-docs` and `writing-plainly`. Where a change touches a user guide in a Laravel app, also apply `writing-user-guides`. Where it touches an ADR, also apply `writing-adrs`.
+Catch the docs up with code changes made without them. Apply `writing-repo-docs` and `writing-plainly`. Where it touches an ADR, also apply `writing-adrs`.
 
 Type: technical
 

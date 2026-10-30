@@ -7,7 +7,7 @@ metadata:
 ---
 # Audit docs
 
-Check all existing docs against all rules in a full sweep. Apply `writing-repo-docs` and `writing-plainly`. If invoked in a context including user guide folders in a Laravel app, also apply `writing-user-guides`. For ADR folders, also apply `writing-adrs`.
+Check all existing docs against all rules in a full sweep. Apply `writing-repo-docs` and `writing-plainly`. For ADR folders, also apply `writing-adrs`.
 
 Type: technical
 

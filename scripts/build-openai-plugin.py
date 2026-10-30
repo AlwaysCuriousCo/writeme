@@ -31,7 +31,7 @@ def main() -> None:
             "interface": {
                 "displayName": "writeme",
                 "shortDescription": "Plain writing and docs",
-                "longDescription": "Write and edit plain prose, maintain repository documentation and ADRs, and update in-app guides. Repository tasks require access to the relevant files.",
+                "longDescription": "Write and edit plain prose, and maintain repository documentation and ADRs. Repository tasks require access to the relevant files.",
                 "developerName": "Always Curious",
                 "category": "Productivity",
                 "capabilities": ["Edit prose", "Maintain documentation"],
