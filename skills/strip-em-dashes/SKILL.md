@@ -29,9 +29,9 @@ Use what the user named after the command: files, a folder, a glob, or text past
    | A second thought tacked on the end | A period and a new sentence |
 
    If the clause after the dash is filler, delete it instead.
-4. **Fix only the dash.** Don't reword the rest of the sentence or apply other cuts. If the user wants a full editing pass, suggest `/edit-prose`.
-5. **Check.** Run the search again. Every remaining hit must be one that step 2 skipped.
+4. **Fix only the dash.** Don't reword the rest of the sentence or apply other cuts.
+5. **Check.** Run the search again to confirm that every remaining hit was one skipped by step 2.
 
 ## Report
 
-Say how many dashes you removed in each file and list any you left, with the reason (code, quote, range).
+Say how many dashes you removed in each file and number how many you left with a generic reason message (present in code, quote, or range). Provide a list of kept em-dashes ONLY if specified. 
