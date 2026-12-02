@@ -19,7 +19,7 @@ Use the folder or files the user named after the command, or the whole doc tree 
 
 1. **Writing.** Every em dash, phrase from Phrases to cut, and italics used for emphasis, outside code and quotes. Search with grep, then read each hit in context.
 2. **Links.** Every relative link and anchor points at a file and heading that exist.
-3. **Names.** Commands, options, config keys, and labels in the docs still exist in the code. Grep the code to confirm anything in doubt. 
+3. **Names and values.** Commands, options, config keys, and labels in the docs still exist in the code, and stated limits and timings match it. Grep the code to confirm anything in doubt.
 4. **ADRs.** Check that the index lists every ADR, numbers have no duplicates, and that each superseded ADR links to an ADR that exists.
 5. **User guides** (if any). Each `README.md` contents list matches the chapter files and their order (with correct links).
 

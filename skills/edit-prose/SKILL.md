@@ -1,6 +1,6 @@
 ---
 name: edit-prose
-description: "Make the editing pass a person would otherwise make on agent-written text: em dashes, stock phrases, persuasion, coaching, and filler, in the files or text the user names. Use only when the user explicitly invokes edit-prose."
+description: "Make the editing pass a person would otherwise make on agent-written text: em dashes, stock phrases, persuasion, coaching, filler, and UI text that repeats the screen, in the files or text the user names. Use only when the user explicitly invokes edit-prose."
 disable-model-invocation: true
 metadata:
   author: alwayscurious
@@ -15,7 +15,7 @@ Type: general
 
 Use what the user named after the command: files, a folder, a glob, or text pasted into the message. If they named nothing, use the markdown and text files changed in the working tree. If that is empty too, ask.
 
-For pasted text, reply with the edited text. For files, edit them in place.
+For pasted text, reply with the edited text. For files, edit them in place. In source files, edit only the text people see (labels, descriptions, helper text, dialog text), and apply Text on a screen in `writing-plainly`.
 
 ## Steps
 
@@ -28,4 +28,4 @@ For pasted text, reply with the edited text. For files, edit them in place.
 
 ## Report
 
-For files, list each one with a line on what changed. Note any sentence you kept that a rule would cut, and why. Put notes under returned/edited text when returning from pasted text.
+For files, list each one with a line on what changed. Note any sentence you kept that a rule would cut, and why. List any control whose text explains when it does nothing, as a candidate to hide. Put notes under returned/edited text when returning from pasted text.

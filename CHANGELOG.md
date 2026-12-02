@@ -12,6 +12,7 @@ All notable changes to writeme are documented here. This project adheres to
 - User-invoked skills: `/strip-em-dashes`, `/edit-prose`, `/write-doc`, `/write-adr`, `/setup-docs`, `/update-docs`, and `/audit-docs`.
 - Claude Code plugin and marketplace manifests in `.claude-plugin/`.
 - Grok Build install instructions, through the Claude Code plugin or skills.sh.
+- Rules for text on a screen in `writing-plainly`: one short sentence per description, nothing the controls already show, no safeguards the system enforces, and values that hold in every environment. `/edit-prose` applies them to UI text in source files, and `/audit-docs` checks stated limits and timings against the code.
 
 ### Changed
 

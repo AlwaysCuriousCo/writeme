@@ -51,6 +51,7 @@ Updating the docs is part of the change, in the same commit.
 - **Lead with what the reader came for.** The first sentence says what the page covers. No preamble.
 - **Name things exactly as the code or screen does**: the command, flag, option, or label, in code format or bold as the repo already does.
 - **Show the real thing.** Use commands, config, and output copied from the repo, not invented ones.
+- **Cover every environment.** Where a path or value differs per environment, write a placeholder such as `infra/envs/<env>/`. Don't name one environment as if it were the only one.
 - **Link with relative paths** to other docs in the repo.
 
 ## Checklist

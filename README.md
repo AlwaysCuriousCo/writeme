@@ -10,6 +10,7 @@ Left alone, coding agents:
 
 - add em dashes, "simply", "just", and "This is where…" openers
 - write sentences that persuade, reassure, or coach the reader instead of stating what is there
+- explain on screen what the fields and controls next to the text already show
 - append a paragraph for each change instead of fixing the sentence that is now wrong
 - let docs and ADRs drift from the code they describe
 
@@ -21,6 +22,7 @@ With the skills installed, the agent makes these edits itself:
 | **Settings → Templates.** This is where the templates your team uses are managed. | **Settings → Templates.** The templates your team uses. |
 | Members are managed from the detail page, no need to open the form. | Manage members from the detail page. |
 | This is the fast way to copy last month's report. | *(deleted)* |
+| Change a user's username. They are signed out and sign in with the new name. | Change a user's username and sign them out. |
 
 ## What's included
 
@@ -33,7 +35,7 @@ Ten skills in two kinds, following the split in [Matt Pocock's skills](https://g
 
 | Skill | Covers |
 |---|---|
-| [writing-plainly](skills/writing-plainly/SKILL.md) | All prose people read: no em dashes, no stock phrases, no persuasion or coaching, no invented examples. Every other skill builds on it. |
+| [writing-plainly](skills/writing-plainly/SKILL.md) | All prose people read: no em dashes, no stock phrases, no persuasion or coaching, no invented examples, and UI text that says only what the screen doesn't. Every other skill builds on it. |
 | [writing-repo-docs](skills/writing-repo-docs/SKILL.md) | Reads the repo's doc structure, picks the document a change belongs in, and treats the doc update as part of done. |
 | [writing-adrs](skills/writing-adrs/SKILL.md) | Finds the repo's ADRs, checks changes against accepted decisions, and writes or supersedes ADRs. |
 
@@ -41,7 +43,7 @@ Ten skills in two kinds, following the split in [Matt Pocock's skills](https://g
 
 | Command | Does |
 |---|---|
-| [edit-prose](skills/edit-prose/SKILL.md) | The full editing pass: em dashes, stock phrases, persuasion, coaching, filler. |
+| [edit-prose](skills/edit-prose/SKILL.md) | The full editing pass: em dashes, stock phrases, persuasion, coaching, filler, and UI text in source files. |
 | [strip-em-dashes](skills/strip-em-dashes/SKILL.md) | Rewrites every em dash out of the files or text you name, and changes nothing else. |
 | [write-doc](skills/write-doc/SKILL.md) | Drafts a new document from a short interview. |
 | [write-adr](skills/write-adr/SKILL.md) | Records a decision as a new ADR, or supersedes one. |
