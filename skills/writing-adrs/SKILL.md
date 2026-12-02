@@ -12,7 +12,7 @@ Type: technical
 
 ## Find the ADRs
 
-Look for `docs/adr/`, `docs/decisions/`, `doc/adr/`, `doc/architecture/decisions/`, or an `.adr-dir` file naming the folder. An app's `CLAUDE.md` / `AGENTS.md` may name another. Read the index if there is one, then the most recent two or three ADRs to learn the format.
+Look for `docs/adr/`, `docs/decisions/`, `doc/adr/`, `doc/architecture/decisions/`, or an `.adr-dir` file naming the folder. The repo's `CLAUDE.md` or `AGENTS.md` may name another. Read the index if there is one, then the most recent two or three ADRs to learn the format.
 
 Match what you find:
 

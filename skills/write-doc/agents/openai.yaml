@@ -1,5 +1,5 @@
 interface:
   display_name: "Write a doc"
-  short_description: "Draft a document from source material."
+  short_description: "Draft a document from a short interview."
 policy:
   allow_implicit_invocation: false

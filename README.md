@@ -28,7 +28,7 @@ With the skills installed, the agent makes these edits itself:
 
 Ten skills in two kinds:
 
-- **Model-invoked**The agent loads one when the task fits.
+- **Model-invoked** skills load when the task fits.
 - **User-invoked** skills run only when you call them.
 
 ### Model-invoked
@@ -114,7 +114,6 @@ Call a user-invoked skill by name:
 | Claude Code, Claude Cowork | `/edit-prose`, or `/writeme:edit-prose` when installed as a plugin |
 | Codex | `$edit-prose` |
 | Grok Build | `/edit-prose` |
-| ChatGPT | `@edit-prose` |
 
 Name the files, a folder, or paste the text after the command. With no target, `edit-prose` and `strip-em-dashes` work on the markdown and text files changed in the working tree.
 
@@ -128,7 +127,7 @@ Name the files, a folder, or paste the text after the command. With no target, `
 
 ## Contributing
 
-These rules come from our own real editing passes. To help us improve writeme, open an issue with a text comparison of agentic output next to your own editing passes and we'll see if it can be wrapped up into the skills. 
+To suggest a rule, open an issue with the agent's text next to your edit of it. To add a skill, follow the steps below and open a pull request.
 
 ```
 .agents/plugins/marketplace.json # Codex marketplace
@@ -154,9 +153,10 @@ skills/
 To add a skill:
 
 1. Create its folder in `skills/`.
-2. Add its path to `.claude-plugin/plugin.json`.
-3. Add a row to the matching table in this README.
-4. For a user-invoked skill, set `disable-model-invocation: true` in `SKILL.md` and `policy.allow_implicit_invocation: false` in `agents/openai.yaml`. A user-invoked skill may apply model-invoked skills, never another user-invoked one.
+2. In its `SKILL.md`, add a `Type:` line after the first paragraph: `general` for any writing, `technical` for work on a repository.
+3. Add its path to `.claude-plugin/plugin.json`.
+4. Add a row to the matching table in this README.
+5. For a user-invoked skill, set `disable-model-invocation: true` in `SKILL.md` and `policy.allow_implicit_invocation: false` in `agents/openai.yaml`. A user-invoked skill may apply model-invoked skills, never another user-invoked one.
 
 When releasing, keep the version the same in `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json`. `python3 scripts/build-openai-plugin.py` checks this and writes the ChatGPT archive to `dist/`.
 

@@ -6,9 +6,9 @@ metadata:
 ---
 # Writing repo docs
 
-Type: technical
-
 How to add and maintain documentation in a repository so it fits the structure already there. Apply `writing-plainly` to every sentence you write. For an architecture decision, also apply `writing-adrs`.
+
+Type: technical
 
 ## Read the structure first
 

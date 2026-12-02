@@ -7,9 +7,9 @@ metadata:
 ---
 # Strip em dashes
 
-Type: general
-
 Remove em dashes from text without changing what it says. Apply the em dash rule and What not to touch from `writing-plainly`. Change nothing else.
+
+Type: general
 
 ## Target
 
@@ -34,4 +34,4 @@ Use what the user named after the command: files, a folder, a glob, or text past
 
 ## Report
 
-Say how many dashes you removed in each file and number how many you left with a generic reason message (present in code, quote, or range). Provide a list of kept em-dashes ONLY if specified. 
+Say how many dashes you removed in each file, and how many you left, grouped by reason: code, quote, or range. List each kept dash only if the user asks.

@@ -8,6 +8,8 @@ metadata:
 
 The rules every other writing skill in this set builds on. They come from human editing passes on agent-written text: each rule is an edit a person kept making by hand. Apply them as you write, then check the result before you finish, so nobody has to make those edits again.
 
+Type: general
+
 ## Say what is there
 
 Keep a sentence only if it tells the reader something they act on or need to know. Cut sentences whose job is to persuade, reassure, coach, or justify.
@@ -30,7 +32,7 @@ Cut first. Summarize only if the reader needs the information, and then in one s
 - **No italics for emphasis.** `*not*` becomes `not`.
 - **No invented examples.** Don't make up sample records, names, quotes, or numbers. Describe what the thing does, or use a real example from the source.
 - **Shorter is better.** "Lists contacts for each account" beats "The people an account can be reached through. Contact entries are both…".
-- **One idea per sentence.** Split a long sentence into short ones. A clause in brackets gets its own sentence. "The certificate is validated over HTTP (or, with pre-validation on, by two TXT records)" becomes "The certificate is validated over HTTP. With pre-validation on, two TXT records validate it." Brackets around a short value, such as a path or hostname, can stay.
+- **One idea per sentence.** Split a long sentence into short ones. A clause in parentheses gets its own sentence. "The certificate is validated over HTTP (or, with pre-validation on, by two TXT records)" becomes "The certificate is validated over HTTP. With pre-validation on, two TXT records validate it." Parentheses around a short value, such as a path or hostname, can stay.
 - **Plain words.** Use the word the reader uses. Don't swap a common word for an impressive one.
 
 ## Phrases to cut

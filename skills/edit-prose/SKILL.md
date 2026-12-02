@@ -28,4 +28,4 @@ For pasted text, reply with the edited text. For files, edit them in place. In s
 
 ## Report
 
-For files, list each one with a line on what changed. Note any sentence you kept that a rule would cut, and why. List any control whose text explains when it does nothing, as a candidate to hide. Put notes under returned/edited text when returning from pasted text.
+For files, list each one with a line on what changed. Note any sentence you kept that a rule would cut, and why. List any control whose text explains when it does nothing, as a candidate to hide. For pasted text, put these notes under the edited text.

@@ -22,7 +22,7 @@ Read the structure as Read the structure first in `writing-repo-docs` describes,
 
 ## 2. Confirm
 
-Report finding to users via a short list and ask clarifying questions if needed. Do not create folders unless specified.
+List the findings for the user and ask about anything unclear. Don't create folders unless the user asks for them.
 
 ## 3. Write the instructions
 
@@ -32,7 +32,7 @@ Add this section to `CLAUDE.md` or `AGENTS.md` (whichever the repo uses, `AGENTS
 ## Documentation
 
 - Developer docs: `docs/`. ADRs: `docs/adr/` (Nygard format).
-- User guides: `docs/guide-admin/` (staff), `docs/guide-app/` (customers). These are end-user manuals, not developer docs.
+- User guides: `docs/guides/` (customers). These are end-user manuals, not developer docs.
 - A change is not done until the docs it affects match, in the same change. Activate the `writing-repo-docs` skill before adding or editing a doc.
 - Before changing something an accepted ADR covers, activate `writing-adrs`.
 - Write all prose for people with the `writing-plainly` skill.
