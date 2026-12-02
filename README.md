@@ -26,10 +26,10 @@ With the skills installed, the agent makes these edits itself:
 
 ## What's included
 
-Ten skills in two kinds, following the split in [Matt Pocock's skills](https://github.com/mattpocock/skills):
+Ten skills in two kinds:
 
-- **Model-invoked** skills hold the rules. The agent loads one when the task fits, such as writing a doc, changing a feature whose docs must change, or touching something an ADR covers.
-- **User-invoked** skills run only when you call them. Each runs one task using the rules.
+- **Model-invoked**The agent loads one when the task fits.
+- **User-invoked** skills run only when you call them.
 
 ### Model-invoked
 
