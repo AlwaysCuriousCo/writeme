@@ -36,7 +36,7 @@ Ten skills in two kinds:
 | Skill | Covers |
 |---|---|
 | [writing-plainly](skills/writing-plainly/SKILL.md) | All prose people read: no em dashes, no stock phrases, no persuasion or coaching, no invented examples, and UI text that says only what the screen doesn't. Every other skill builds on it. |
-| [writing-repo-docs](skills/writing-repo-docs/SKILL.md) | Reads the repo's doc structure, picks the document a change belongs in, and treats the doc update as part of done. |
+| [writing-repo-docs](skills/writing-repo-docs/SKILL.md) | Reads the repo's doc structure, picks the document a change belongs in, treats the doc update as part of done, and keeps user guides to what the screen doesn't show. |
 | [writing-adrs](skills/writing-adrs/SKILL.md) | Finds the repo's ADRs, checks changes against accepted decisions, and writes or supersedes ADRs. |
 
 ### User-invoked

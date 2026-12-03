@@ -13,6 +13,7 @@ All notable changes to writeme are documented here. This project adheres to
 - Claude Code plugin and marketplace manifests in `.claude-plugin/`.
 - Grok Build install instructions, through the Claude Code plugin or skills.sh.
 - Rules for text on a screen in `writing-plainly`: one short sentence per description, nothing the controls already show, no safeguards the system enforces, and values that hold in every environment. `/edit-prose` applies them to UI text in source files, and `/audit-docs` checks stated limits and timings against the code.
+- Rules for user guides to a screen in `writing-repo-docs`: cover what the screen doesn't tell the reader, and cut steps they already took, steps the screen walks them through, and fields whose labels explain themselves.
 
 ### Changed
 
